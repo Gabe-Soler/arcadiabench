@@ -1,0 +1,29 @@
+{
+  "id": "arcadiaos",
+  "version": "1.1.1",
+  "name": "ArcadiaOS",
+  "authors": [
+    "Gabe-Soler"
+  ],
+  "licence": "MIT",
+  "baseline": false,
+  "summary": "1.1.0 with one fix: while the site's energy reserve waits for Earth, a robot about to run flat takes the charging slot of one that can spare it.",
+  "source": {
+    "repository": "https://github.com/Gabe-Soler/arcadiaos",
+    "commit": "7d008cb166631753a6d165bd816c94b4fc4b1104"
+  },
+  "tracks": [
+    "standard",
+    "fleet"
+  ],
+  "fleet": {
+    "crew": {
+      "scout": 2,
+      "excavator": 1,
+      "hauler": 1,
+      "compactor_sinterer": 10
+    },
+    "mass_kg": 9900,
+    "designed_by": "arcadiaos"
+  }
+}
